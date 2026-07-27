@@ -19,3 +19,11 @@ Feature: It covers login and logout scenarios/Test cases
     Then Verify user login to actiTime successful
       | userName | password |
       | admin1   | manager1 |
+
+  @LoginTests @RegressionTest-2
+  Scenario: Verify login functionality with valid credentials for actiTime
+#    Given Verify user navigates the URL successful
+    Then Verify user login to actiTime successful
+      | userName | password |
+      | admin    | manager  |
+    And Verify user logout from the actiTime
